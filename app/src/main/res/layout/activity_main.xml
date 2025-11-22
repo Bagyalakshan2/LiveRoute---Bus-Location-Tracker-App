@@ -6,8 +6,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity"
-    android:background="#FFFFFF"
-    tools:ignore="ExtraText">
+
+    >
 
 
     <ImageView
@@ -23,16 +23,18 @@
         app:layout_constraintTop_toTopOf="parent" />
 
     <Button
-        android:id="@+id/button"
+        android:id="@+id/Login"
         android:layout_width="match_parent"
         android:layout_height="60sp"
         android:layout_gravity="center"
         android:layout_margin="10sp"
         android:layout_marginStart="100dp"
+        app:backgroundTint="#03A9F4"
+
+
+
         android:text="Log In"
         android:textSize="20sp"
-
-
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="1.0"
@@ -47,6 +49,7 @@
         android:layout_margin="10sp"
         android:text="Register"
         android:textSize="20sp"
+        app:backgroundTint="#03A9F4"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.637"
